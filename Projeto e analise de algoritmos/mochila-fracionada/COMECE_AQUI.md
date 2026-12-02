@@ -32,4 +32,4 @@ py -3 reproduzir.py
 
 O resultado padrão deve ter **2.200 kg transportados e 3.016,67 pontos de importância**. Em `resultados/enunciado_2200kg/relatorio.html` já existe um relatório dessa execução. Abra esse arquivo para ver o visual mesmo antes de executar o Python.
 
-O README contém a explicação do algoritmo, a prova de correção, os exemplos, a complexidade e os passos para publicar no GitHub. No GitHub, este projeto é uma subpasta de `AnnaBeatriz9572/College-assignments`; use o Git do repositório principal. A equipe ainda deve preencher os nomes e as contribuições reais dos integrantes e inserir o link do vídeo após a publicação no YouTube.
+O README contém a explicação do algoritmo, a prova de correção, os exemplos, a complexidade e os passos para publicar no GitHub. A pasta `.git` contém o repositório local inicializado; nomes de integrantes, primeiro commit, publicação no GitHub e link do vídeo serão concluídos pela equipe.

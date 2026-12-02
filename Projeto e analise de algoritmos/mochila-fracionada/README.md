@@ -199,23 +199,29 @@ A leitura e a escrita também dependem do tamanho dos textos e dos arquivos, al�
 | `reproduzir.py` | Reexecução dos quatro cenários da entrega |
 | `docs/guia_demonstracao.md` | Sequência sugerida para a demonstração do programa |
 
-## Repositório e atualizações
+## Versionamento e publicação
 
-Este projeto fica dentro do repositório público [AnnaBeatriz9572/College-assignments](https://github.com/AnnaBeatriz9572/College-assignments), na pasta `Projeto e analise de algoritmos/mochila-fracionada`.
-
-Para obter uma cópia, com o Git instalado:
+A pasta entregue contém um repositório Git inicializado na branch `main`. Não há remoto nem commit inicial. Se o Git estiver instalado, após revisar os arquivos, configure sua identidade **neste repositório** e crie o primeiro commit:
 
 ```powershell
-git clone https://github.com/AnnaBeatriz9572/College-assignments.git
-cd "College-assignments/Projeto e analise de algoritmos/mochila-fracionada"
-py -3 main.py --capacidade 2200 --abrir
+git config user.name "SEU NOME"
+git config user.email "SEU EMAIL DO GITHUB"
+git add .
+git commit -m "Implementa mochila fracionada e documenta resultados"
 ```
 
-Para atualizar um clone existente, confira primeiro `git status` e preserve alterações locais. Com a pasta de trabalho limpa, use `git pull --ff-only`. Este projeto é uma subpasta do repositório College-assignments; não inicialize outro `.git` dentro dela.
+Crie um repositório **público e vazio**, sem README automático, em sua conta do GitHub. Substitua `SEU_USUARIO` e `SEU_REPOSITORIO` pelos nomes reais:
+
+```powershell
+git remote add origin https://github.com/SEU_USUARIO/SEU_REPOSITORIO.git
+git push -u origin main
+```
+
+Esses comandos de publicação são instruções para a equipe; o projeto não foi publicado automaticamente. Caso uma ferramenta de extração descarte a pasta `.git`, execute `git init -b main` antes dos comandos acima.
 
 ## Vídeo e participação
 
-**Vídeo no YouTube: pendente.** A produção do vídeo narrado será acompanhada em [`video/README.md`](video/README.md). O link público será incluído após a publicação no YouTube.
+**Vídeo no YouTube: pendente de produção e publicação.** Depois da publicação, substituir este aviso pelo link real.
 
 **Integrantes e contribuições: a equipe deve preencher os nomes e as atividades efetivamente realizadas.** Não foram presumidos autores nem participações. Todos devem compreender a implementação e participar da produção e da explicação, conforme o enunciado.
 
